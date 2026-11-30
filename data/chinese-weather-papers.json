@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T03:43:23Z",
+  "updatedAt": "2026-11-30T04:11:14Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
   "count": 40,
   "papers": [
@@ -245,6 +245,14 @@
     },
     {
       "topic": "中文期刊",
+      "title": "河北一次秋季暴雨过程的偏东风特征及对称不稳定性分析",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-182"
+    },
+    {
+      "topic": "中文期刊",
       "title": "拉格朗日视角下郑州“7·20”特大暴雨水汽输送过程的极端性研究",
       "journal": "暴雨灾害",
       "year": "最新目录",
@@ -274,14 +282,6 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
       "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-190"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "青藏高原东北侧一次极端暴雨过程的成因分析",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-038"
     },
     {
       "topic": "中文期刊",
