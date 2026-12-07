@@ -1,48 +1,8 @@
 {
-  "updatedAt": "2026-12-06T03:55:12Z",
+  "updatedAt": "2026-12-07T04:13:50Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
-  "count": 40,
+  "count": 35,
   "papers": [
-    {
-      "topic": "中文期刊",
-      "title": "CMA国家级中尺度业务模式预报性能评估",
-      "journal": "应用气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
-      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260601"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "我国茶叶品质气象估算及时空演变特征",
-      "journal": "应用气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
-      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260602"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "基于SIF的东北地区大豆干旱监测指标构建",
-      "journal": "应用气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
-      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260603"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "东北典型生态系统蒸散模拟的机器学习方法对比",
-      "journal": "应用气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
-      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260604"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "人工引雷中金属氧化物避雷器响应特性",
-      "journal": "应用气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
-      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260605"
-    },
     {
       "topic": "中文期刊",
       "title": "2026年第52卷11期目录",
@@ -327,10 +287,10 @@
   "statuses": [
     {
       "source": "应用气象学报",
-      "ok": true,
-      "count": 5,
+      "ok": false,
+      "count": 0,
       "url": "https://qikan.camscma.cn/ch/index.aspx",
-      "message": "成功"
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "气象",
@@ -396,5 +356,10 @@
       "message": "未采集到论文"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "应用气象学报",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ]
 }
