@@ -1,8 +1,48 @@
 {
-  "updatedAt": "2026-12-07T04:13:50Z",
+  "updatedAt": "2026-12-08T08:09:58Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
-  "count": 35,
+  "count": 40,
   "papers": [
+    {
+      "topic": "中文期刊",
+      "title": "CMA国家级中尺度业务模式预报性能评估",
+      "journal": "应用气象学报",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
+      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260601"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "我国茶叶品质气象估算及时空演变特征",
+      "journal": "应用气象学报",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
+      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260602"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "基于SIF的东北地区大豆干旱监测指标构建",
+      "journal": "应用气象学报",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
+      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260603"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "东北典型生态系统蒸散模拟的机器学习方法对比",
+      "journal": "应用气象学报",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
+      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260604"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "人工引雷中金属氧化物避雷器响应特性",
+      "journal": "应用气象学报",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
+      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260605"
+    },
     {
       "topic": "中文期刊",
       "title": "2026年第52卷11期目录",
@@ -205,6 +245,14 @@
     },
     {
       "topic": "中文期刊",
+      "title": "基于SRCTN 算法的降水场精细化重建方法研究",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-268"
+    },
+    {
+      "topic": "中文期刊",
       "title": "2413号台风“贝碧嘉”引发安徽强降水的特征及预报偏差分析",
       "journal": "暴雨灾害",
       "year": "最新目录",
@@ -234,14 +282,6 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
       "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-182"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "拉格朗日视角下郑州“7·20”特大暴雨水汽输送过程的极端性研究",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-040"
     },
     {
       "topic": "中文期刊",
@@ -287,10 +327,10 @@
   "statuses": [
     {
       "source": "应用气象学报",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 5,
       "url": "https://qikan.camscma.cn/ch/index.aspx",
-      "message": "HTTP Error 403: Forbidden"
+      "message": "成功"
     },
     {
       "source": "气象",
@@ -356,10 +396,5 @@
       "message": "未采集到论文"
     }
   ],
-  "errors": [
-    {
-      "source": "应用气象学报",
-      "error": "HTTP Error 403: Forbidden"
-    }
-  ]
+  "errors": []
 }
