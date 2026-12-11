@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:15:57Z",
+  "updatedAt": "2026-12-11T12:00:24Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
   "count": 40,
   "papers": [
@@ -245,6 +245,22 @@
     },
     {
       "topic": "中文期刊",
+      "title": "双低空急流背景下广西沿海一次暖区暴雨的形成机制",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-176"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "台风“暹芭”(2203) 由南海至内陆不同阶段雨滴谱特征分析",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-175"
+    },
+    {
+      "topic": "中文期刊",
       "title": "近40 a青藏高原地区对流活动研究进展",
       "journal": "暴雨灾害",
       "year": "最新目录",
@@ -266,22 +282,6 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
       "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-040"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "基于MLP方法对CMA-MESO模式在华中地区夏季降水预报的订正研究",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-249"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "基于SRCTN 算法的降水场精细化重建方法研究",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-268"
     },
     {
       "topic": "中文期刊",
