@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T12:00:24Z",
+  "updatedAt": "2026-12-12T12:18:07Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
-  "count": 40,
+  "count": 35,
   "papers": [
     {
       "topic": "中文期刊",
@@ -125,6 +125,14 @@
     },
     {
       "topic": "中文期刊",
+      "title": "2001–2023年黄土高原蒸散发总量及分量时空变化与水分约束的多源遥感产品对比",
+      "journal": "大气科学",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《大气科学》官网最新页面采集。",
+      "url": "https://www.iapjournals.ac.cn/dqkx/article/doi/10.3878/j.issn.1006-9895.2612.26109"
+    },
+    {
+      "topic": "中文期刊",
       "title": "北大西洋和太平洋年代际变率（AMV / PDV）研究进展",
       "journal": "大气科学",
       "year": "最新目录",
@@ -154,14 +162,6 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《大气科学》官网最新页面采集。",
       "url": "https://www.iapjournals.ac.cn/dqkx/article/doi/10.3878/j.issn.1006-9895.2611.26201"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "重庆仙女山机场一次无人机人工消暖雾试验效果研究",
-      "journal": "大气科学",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《大气科学》官网最新页面采集。",
-      "url": "https://www.iapjournals.ac.cn/dqkx/article/doi/10.3878/j.issn.1006-9895.2610.26047"
     },
     {
       "topic": "中文期刊",
@@ -282,46 +282,6 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
       "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-040"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "基于WRF-Fire的山地林火气象-火场耦合数值模拟研究",
-      "journal": "气象科技",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
-      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260311"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "基于机器学习的中国未来极端高温预测",
-      "journal": "气象科技",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
-      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260304"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "融合多源信息的龙卷爆发事件灾情调查方法研究",
-      "journal": "气象科技",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
-      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260109"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "多参量云体追踪识别技术在人工增雨作业效果评估中的应用",
-      "journal": "气象科技",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
-      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260108"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "高空大型无人机机载下投探空资料与加密探空资料对比分析",
-      "journal": "气象科技",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
-      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260103"
     }
   ],
   "statuses": [
@@ -383,10 +343,10 @@
     },
     {
       "source": "气象科技",
-      "ok": true,
-      "count": 5,
+      "ok": false,
+      "count": 0,
       "url": "http://www.qxkj.net.cn/",
-      "message": "成功"
+      "message": "HTTP Error 502: Bad Gateway"
     },
     {
       "source": "中国农业气象",
@@ -396,5 +356,10 @@
       "message": "未采集到论文"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "气象科技",
+      "error": "HTTP Error 502: Bad Gateway"
+    }
+  ]
 }
