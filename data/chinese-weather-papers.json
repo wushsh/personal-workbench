@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:40:41Z",
+  "updatedAt": "2026-12-15T16:44:09Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
   "count": 40,
   "papers": [
@@ -245,6 +245,22 @@
     },
     {
       "topic": "中文期刊",
+      "title": "构建短期天气深度学习预报模型范式及华东实践探索",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-333"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "基于人工智能的强对流天气短临预报研究综述",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-339"
+    },
+    {
+      "topic": "中文期刊",
       "title": "双低空急流背景下广西沿海一次暖区暴雨的形成机制",
       "journal": "暴雨灾害",
       "year": "最新目录",
@@ -266,22 +282,6 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
       "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-255"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "拉格朗日视角下郑州“7·20”特大暴雨水汽输送过程的极端性研究",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-042"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "基于多源业务探测资料的湖南三次暴雪过程分析",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-040"
     },
     {
       "topic": "中文期刊",
