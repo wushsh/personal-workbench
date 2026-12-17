@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T10:13:56Z",
+  "updatedAt": "2026-12-17T03:14:34Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
-  "count": 35,
+  "count": 30,
   "papers": [
     {
       "topic": "中文期刊",
@@ -205,46 +205,6 @@
     },
     {
       "topic": "中文期刊",
-      "title": "构建短期天气深度学习预报模型范式及华东实践探索",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-333"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "基于人工智能的强对流天气短临预报研究综述",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-339"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "双低空急流背景下广西沿海一次暖区暴雨的形成机制",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-176"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "台风“暹芭”(2203) 由南海至内陆不同阶段雨滴谱特征分析",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-175"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "近40 a青藏高原地区对流活动研究进展",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-255"
-    },
-    {
-      "topic": "中文期刊",
       "title": "基于WRF-Fire的山地林火气象-火场耦合数值模拟研究",
       "journal": "气象科技",
       "year": "最新目录",
@@ -336,10 +296,10 @@
     },
     {
       "source": "暴雨灾害",
-      "ok": true,
-      "count": 5,
+      "ok": false,
+      "count": 0,
       "url": "http://byzh.org.cn/",
-      "message": "成功"
+      "message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "气象科技",
@@ -360,6 +320,10 @@
     {
       "source": "气象学报",
       "error": "timed out"
+    },
+    {
+      "source": "暴雨灾害",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     }
   ]
 }
