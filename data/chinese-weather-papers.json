@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:53:31Z",
+  "updatedAt": "2026-12-21T02:02:27Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
   "count": 35,
   "papers": [
@@ -205,43 +205,43 @@
     },
     {
       "topic": "中文期刊",
-      "title": "四类环流形势下影响山东的台风降水特征及其暴雨诊断指标分析",
+      "title": "基于模式模拟的台风“竹节草”影响江都暴雨特征和机制研究",
       "journal": "暴雨灾害",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-104"
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-224"
     },
     {
       "topic": "中文期刊",
-      "title": "基于最优消空阈值和频率匹配相结合的宁夏降水预报客观订正方法研究",
+      "title": "猫儿山风场演变特征及对桂林前汛期暴雨强度与落区的指示作用",
       "journal": "暴雨灾害",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-190"
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-126"
     },
     {
       "topic": "中文期刊",
-      "title": "一种面向典型工业园区暴雨灾害风险预警模型研究与验证",
+      "title": "基于多源业务探测资料的湖南三次暴雪过程分析",
       "journal": "暴雨灾害",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-166"
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-040"
     },
     {
       "topic": "中文期刊",
-      "title": "基于多模式对比评估的台风“贝碧嘉”灾害性天气机制分析",
+      "title": "“21•6”东北冷涡暴雨多尺度作用与水汽源区定量贡献分析",
       "journal": "暴雨灾害",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-273"
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-178"
     },
     {
       "topic": "中文期刊",
-      "title": "湖北省短时强降水雨团的识别及分类特征研究",
+      "title": "灾害性天气电力系统风险评估方法及试验研究",
       "journal": "暴雨灾害",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-053"
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-233"
     },
     {
       "topic": "中文期刊",
