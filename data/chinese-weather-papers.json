@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23T03:19:34Z",
+  "updatedAt": "2026-12-24T03:14:07Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
-  "count": 25,
+  "count": 35,
   "papers": [
     {
       "topic": "中文期刊",
@@ -42,6 +42,46 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
       "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260605"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "2026年第52卷11期目录",
+      "journal": "气象",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
+      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=2026110101&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "2026年第52卷11期封面",
+      "journal": "气象",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
+      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=2026110102&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "一次春季极端雨雪天气相态构成及云微物理成因分析",
+      "journal": "气象",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
+      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261101&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "沈阳两次雨雪过程降水相态转换的多源观测特征分析",
+      "journal": "气象",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
+      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261102&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "广西一次区域性暴雨前后阶段的热力和动力及地形作用差异",
+      "journal": "气象",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
+      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261103&flag=1"
     },
     {
       "topic": "中文期刊",
@@ -165,27 +205,11 @@
     },
     {
       "topic": "中文期刊",
-      "title": "青藏高原东北侧一次极端暴雨过程的成因分析",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-038"
-    },
-    {
-      "topic": "中文期刊",
       "title": "1990—2022年暖季黄淮气旋及其暴雨天气特征",
       "journal": "暴雨灾害",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
       "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-131"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "东北冷涡背景下同一线状风暴内两类γ中尺度涡旋的观测特征研究",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-102"
     },
     {
       "topic": "中文期刊",
@@ -197,11 +221,67 @@
     },
     {
       "topic": "中文期刊",
-      "title": "基于模式模拟的台风“竹节草”影响江都暴雨特征和机制研究",
+      "title": "国家级多源融合降水产品在汉江航道的适用性评估",
       "journal": "暴雨灾害",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-224"
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-087"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "长江流域逐时快速循环同化预报系统的评估检验",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-077"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "典型工业园区暴雨灾害风险预警模型研究与验证",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-166"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "基于WRF-Fire的山地林火气象-火场耦合数值模拟研究",
+      "journal": "气象科技",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
+      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260311"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "基于机器学习的中国未来极端高温预测",
+      "journal": "气象科技",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
+      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260304"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "融合多源信息的龙卷爆发事件灾情调查方法研究",
+      "journal": "气象科技",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
+      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260109"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "多参量云体追踪识别技术在人工增雨作业效果评估中的应用",
+      "journal": "气象科技",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
+      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260108"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "高空大型无人机机载下投探空资料与加密探空资料对比分析",
+      "journal": "气象科技",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
+      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260103"
     }
   ],
   "statuses": [
@@ -214,17 +294,17 @@
     },
     {
       "source": "气象",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 5,
       "url": "http://qxqk.nmc.cn/qx/ch/index.aspx",
-      "message": "timed out"
+      "message": "成功"
     },
     {
       "source": "气象学报",
       "ok": false,
       "count": 0,
       "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/index.aspx",
-      "message": "HTTP Error 504: Gateway Time-out"
+      "message": "timed out"
     },
     {
       "source": "大气科学",
@@ -263,10 +343,10 @@
     },
     {
       "source": "气象科技",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 5,
       "url": "http://www.qxkj.net.cn/",
-      "message": "timed out"
+      "message": "成功"
     },
     {
       "source": "中国农业气象",
@@ -278,15 +358,7 @@
   ],
   "errors": [
     {
-      "source": "气象",
-      "error": "timed out"
-    },
-    {
       "source": "气象学报",
-      "error": "HTTP Error 504: Gateway Time-out"
-    },
-    {
-      "source": "气象科技",
       "error": "timed out"
     }
   ]
