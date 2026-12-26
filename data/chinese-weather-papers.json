@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:03:02Z",
+  "updatedAt": "2026-12-26T02:59:43Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
   "count": 40,
   "papers": [
@@ -245,6 +245,30 @@
     },
     {
       "topic": "中文期刊",
+      "title": "基于降水概率指数的最优百分位集成预报技术及应用评估",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-141"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "人工影响飑线弓形回波的分裂减弱效应及作用机制",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-082"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "2016—2025年甘肃省冰雹时空分布及变化特征",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-204"
+    },
+    {
+      "topic": "中文期刊",
       "title": "长江中下游地区暖季不同组织形态中尺度对流系统特征分析",
       "journal": "暴雨灾害",
       "year": "最新目录",
@@ -258,30 +282,6 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
       "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-038"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "基于经济脆弱性曲线的深圳市暴雨灾害社会经济风险评估",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2024-098"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "1990—2022年暖季黄淮气旋及其暴雨天气特征",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-131"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "弱天气强迫背景下湖南一次极端暖区暴雨过程的γ中尺度涡旋特征",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-185"
     },
     {
       "topic": "中文期刊",
@@ -393,8 +393,13 @@
       "ok": false,
       "count": 0,
       "url": "https://zgnyqx.ieda.org.cn/",
-      "message": "未采集到论文"
+      "message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "中国农业气象",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    }
+  ]
 }
