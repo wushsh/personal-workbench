@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-26T02:59:43Z",
+  "updatedAt": "2026-12-27T02:32:27Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
-  "count": 40,
+  "count": 30,
   "papers": [
     {
       "topic": "中文期刊",
@@ -42,86 +42,6 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
       "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260605"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "2026年第52卷11期目录",
-      "journal": "气象",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
-      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=2026110101&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "2026年第52卷11期封面",
-      "journal": "气象",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
-      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=2026110102&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "一次春季极端雨雪天气相态构成及云微物理成因分析",
-      "journal": "气象",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
-      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261101&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "沈阳两次雨雪过程降水相态转换的多源观测特征分析",
-      "journal": "气象",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
-      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261102&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "广西一次区域性暴雨前后阶段的热力和动力及地形作用差异",
-      "journal": "气象",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
-      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261103&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "雷暴与强对流临近天气预报技术进展",
-      "journal": "气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象学报》官网最新页面采集。",
-      "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/reader/view_abstract.aspx?file_no=20120301&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "苏北地区超级单体风暴环境条件与雷达回波特征",
-      "journal": "气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象学报》官网最新页面采集。",
-      "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/reader/view_abstract.aspx?file_no=20200134&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "区域暴雨过程中两次龙卷风事件分析",
-      "journal": "气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象学报》官网最新页面采集。",
-      "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/reader/view_abstract.aspx?file_no=20120505&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "中国东北龙卷研究:环境特征分析",
-      "journal": "气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象学报》官网最新页面采集。",
-      "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/reader/view_abstract.aspx?file_no=2015031&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "冬季北大西洋涛动与中国西南地区降水的不对称关系",
-      "journal": "气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象学报》官网最新页面采集。",
-      "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/reader/view_abstract.aspx?file_no=20120609&flag=1"
     },
     {
       "topic": "中文期刊",
@@ -334,17 +254,17 @@
     },
     {
       "source": "气象",
-      "ok": true,
-      "count": 5,
+      "ok": false,
+      "count": 0,
       "url": "http://qxqk.nmc.cn/qx/ch/index.aspx",
-      "message": "成功"
+      "message": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "气象学报",
-      "ok": true,
-      "count": 5,
+      "ok": false,
+      "count": 0,
       "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/index.aspx",
-      "message": "成功"
+      "message": "timed out"
     },
     {
       "source": "大气科学",
@@ -393,13 +313,17 @@
       "ok": false,
       "count": 0,
       "url": "https://zgnyqx.ieda.org.cn/",
-      "message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "message": "未采集到论文"
     }
   ],
   "errors": [
     {
-      "source": "中国农业气象",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "source": "气象",
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "source": "气象学报",
+      "error": "timed out"
     }
   ]
 }
