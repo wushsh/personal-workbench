@@ -1,47 +1,47 @@
 {
-  "updatedAt": "2026-12-28T02:49:47Z",
+  "updatedAt": "2026-12-29T04:40:23Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
-  "count": 35,
+  "count": 40,
   "papers": [
     {
       "topic": "中文期刊",
-      "title": "CMA国家级中尺度业务模式预报性能评估",
+      "title": "CMA-MESO环渤海地面要素及风廓线预报检验",
       "journal": "应用气象学报",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
-      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260601"
+      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20270101"
     },
     {
       "topic": "中文期刊",
-      "title": "我国茶叶品质气象估算及时空演变特征",
+      "title": "CMA-CPSv3对冬季阻塞高压的次季节预测能力",
       "journal": "应用气象学报",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
-      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260602"
+      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20270102"
     },
     {
       "topic": "中文期刊",
-      "title": "基于SIF的东北地区大豆干旱监测指标构建",
+      "title": "X波段雷达数据同化对云贵山地降水预报的影响",
       "journal": "应用气象学报",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
-      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260603"
+      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20270103"
     },
     {
       "topic": "中文期刊",
-      "title": "东北典型生态系统蒸散模拟的机器学习方法对比",
+      "title": "CMA-MESO模式自动化测试系统设计与应用",
       "journal": "应用气象学报",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
-      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260604"
+      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20270104"
     },
     {
       "topic": "中文期刊",
-      "title": "人工引雷中金属氧化物避雷器响应特性",
+      "title": "白洋淀湿地水温演变特征及对气象强迫的响应",
       "journal": "应用气象学报",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
-      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20260605"
+      "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20270105"
     },
     {
       "topic": "中文期刊",
@@ -82,6 +82,46 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
       "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261103&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "雷暴与强对流临近天气预报技术进展",
+      "journal": "气象学报",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象学报》官网最新页面采集。",
+      "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/reader/view_abstract.aspx?file_no=20120301&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "苏北地区超级单体风暴环境条件与雷达回波特征",
+      "journal": "气象学报",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象学报》官网最新页面采集。",
+      "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/reader/view_abstract.aspx?file_no=20200134&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "区域暴雨过程中两次龙卷风事件分析",
+      "journal": "气象学报",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象学报》官网最新页面采集。",
+      "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/reader/view_abstract.aspx?file_no=20120505&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "中国东北龙卷研究:环境特征分析",
+      "journal": "气象学报",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象学报》官网最新页面采集。",
+      "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/reader/view_abstract.aspx?file_no=2015031&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "冬季北大西洋涛动与中国西南地区降水的不对称关系",
+      "journal": "气象学报",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象学报》官网最新页面采集。",
+      "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/reader/view_abstract.aspx?file_no=20120609&flag=1"
     },
     {
       "topic": "中文期刊",
@@ -205,43 +245,43 @@
     },
     {
       "topic": "中文期刊",
+      "title": "基于F1分数优化的LightGBM双偏振雷达QPE短时强降水估测技术研究",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-127"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "偏南风背景下秦巴山区致灾性大暴雨特征及成因分析",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-115"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "基于SRCTN 算法的降水场精细化重建方法研究",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-268"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "南京地区低能见度事件预报订正及偏差分析",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-148"
+    },
+    {
+      "topic": "中文期刊",
       "title": "基于降水概率指数的最优百分位集成预报技术及应用评估",
       "journal": "暴雨灾害",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
       "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-141"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "人工影响飑线弓形回波的分裂减弱效应及作用机制",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-082"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "2016—2025年甘肃省冰雹时空分布及变化特征",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-204"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "长江中下游地区暖季不同组织形态中尺度对流系统特征分析",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-158"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "青藏高原东北侧一次极端暴雨过程的成因分析",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-038"
     },
     {
       "topic": "中文期刊",
@@ -301,10 +341,10 @@
     },
     {
       "source": "气象学报",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 5,
       "url": "http://qxxb.ijournals.cn/qxxb_cn/ch/index.aspx",
-      "message": "timed out"
+      "message": "成功"
     },
     {
       "source": "大气科学",
@@ -356,10 +396,5 @@
       "message": "未采集到论文"
     }
   ],
-  "errors": [
-    {
-      "source": "气象学报",
-      "error": "timed out"
-    }
-  ]
+  "errors": []
 }
