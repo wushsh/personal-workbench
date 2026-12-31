@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-30T03:32:07Z",
+  "updatedAt": "2026-12-31T03:43:18Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
-  "count": 40,
+  "count": 30,
   "papers": [
     {
       "topic": "中文期刊",
@@ -42,46 +42,6 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
       "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20270105"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "2026年第52卷11期目录",
-      "journal": "气象",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
-      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=2026110101&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "2026年第52卷11期封面",
-      "journal": "气象",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
-      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=2026110102&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "一次春季极端雨雪天气相态构成及云微物理成因分析",
-      "journal": "气象",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
-      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261101&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "沈阳两次雨雪过程降水相态转换的多源观测特征分析",
-      "journal": "气象",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
-      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261102&flag=1"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "广西一次区域性暴雨前后阶段的热力和动力及地形作用差异",
-      "journal": "气象",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
-      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261103&flag=1"
     },
     {
       "topic": "中文期刊",
@@ -245,6 +205,14 @@
     },
     {
       "topic": "中文期刊",
+      "title": "智能体驱动的极端暴雨诊断分析预报技术",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026−289"
+    },
+    {
+      "topic": "中文期刊",
       "title": "基于F1分数优化的LightGBM双偏振雷达QPE短时强降水估测技术研究",
       "journal": "暴雨灾害",
       "year": "最新目录",
@@ -274,54 +242,6 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
       "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-148"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "基于降水概率指数的最优百分位集成预报技术及应用评估",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-141"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "基于WRF-Fire的山地林火气象-火场耦合数值模拟研究",
-      "journal": "气象科技",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
-      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260311"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "基于机器学习的中国未来极端高温预测",
-      "journal": "气象科技",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
-      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260304"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "融合多源信息的龙卷爆发事件灾情调查方法研究",
-      "journal": "气象科技",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
-      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260109"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "多参量云体追踪识别技术在人工增雨作业效果评估中的应用",
-      "journal": "气象科技",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
-      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260108"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "高空大型无人机机载下投探空资料与加密探空资料对比分析",
-      "journal": "气象科技",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
-      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260103"
     }
   ],
   "statuses": [
@@ -334,10 +254,10 @@
     },
     {
       "source": "气象",
-      "ok": true,
-      "count": 5,
+      "ok": false,
+      "count": 0,
       "url": "http://qxqk.nmc.cn/qx/ch/index.aspx",
-      "message": "成功"
+      "message": "timed out"
     },
     {
       "source": "气象学报",
@@ -383,10 +303,10 @@
     },
     {
       "source": "气象科技",
-      "ok": true,
-      "count": 5,
+      "ok": false,
+      "count": 0,
       "url": "http://www.qxkj.net.cn/",
-      "message": "成功"
+      "message": "<urlopen error [Errno -2] Name or service not known>"
     },
     {
       "source": "中国农业气象",
@@ -396,5 +316,14 @@
       "message": "未采集到论文"
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "source": "气象",
+      "error": "timed out"
+    },
+    {
+      "source": "气象科技",
+      "error": "<urlopen error [Errno -2] Name or service not known>"
+    }
+  ]
 }
