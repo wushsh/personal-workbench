@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T03:43:18Z",
+  "updatedAt": "2027-01-01T03:46:56Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
-  "count": 30,
+  "count": 35,
   "papers": [
     {
       "topic": "中文期刊",
@@ -42,6 +42,46 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《应用气象学报》官网最新页面采集。",
       "url": "https://qikan.camscma.cn/article/doi/10.11898/1001-7313.20270105"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "2026年第52卷12期目录",
+      "journal": "气象",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
+      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=2026120101&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "2026年第52卷12期封面",
+      "journal": "气象",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
+      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=2026120102&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "基于FY-3G降水测量雷达的一次江淮梅雨滴谱特征与潜热结构研究",
+      "journal": "气象",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
+      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261201&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "基于微雨雷达和雨滴谱仪观测的济南一次降水微物理特征",
+      "journal": "气象",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
+      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261202&flag=1"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "江苏弱垂直风切变下的下击暴流雷达特征",
+      "journal": "气象",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象》官网最新页面采集。",
+      "url": "http://qxqk.nmc.cn/qx/ch/reader/view_abstract.aspx?file_no=20261203&flag=1"
     },
     {
       "topic": "中文期刊",
@@ -165,46 +205,6 @@
     },
     {
       "topic": "中文期刊",
-      "title": "一种雷达回波外推的注意力融合和信息回忆的LSTM方法",
-      "journal": "热带气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《热带气象学报》官网最新页面采集。",
-      "url": "https://rdqxxb.itmm.org.cn/article/doi/10.16032/j.issn.1004-4965.2023.057"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "局地水汽异常引起的非绝热加热对2016/2017年中国南方暖冬的影响",
-      "journal": "热带气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《热带气象学报》官网最新页面采集。",
-      "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.026?viewType=HTML"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "1822号“山竹”台风龙卷过程观测与预警分析",
-      "journal": "热带气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《热带气象学报》官网最新页面采集。",
-      "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.042?viewType=HTML"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "资料同化对2017年登陆广东沿海台风的短期降水与路径预报影响",
-      "journal": "热带气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《热带气象学报》官网最新页面采集。",
-      "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.052?viewType=HTML"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "珠江口以西登陆热带气旋引发粤东暴雨的成因和预报着眼点分析",
-      "journal": "热带气象学报",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《热带气象学报》官网最新页面采集。",
-      "url": "https://rdqxxb.itmm.org.cn/cn/article/doi/10.16032/j.issn.1004-4965.2019.002?viewType=HTML"
-    },
-    {
-      "topic": "中文期刊",
       "title": "智能体驱动的极端暴雨诊断分析预报技术",
       "journal": "暴雨灾害",
       "year": "最新目录",
@@ -242,6 +242,46 @@
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
       "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-148"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "基于WRF-Fire的山地林火气象-火场耦合数值模拟研究",
+      "journal": "气象科技",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
+      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260311"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "基于机器学习的中国未来极端高温预测",
+      "journal": "气象科技",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
+      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260304"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "融合多源信息的龙卷爆发事件灾情调查方法研究",
+      "journal": "气象科技",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
+      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260109"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "多参量云体追踪识别技术在人工增雨作业效果评估中的应用",
+      "journal": "气象科技",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
+      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260108"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "高空大型无人机机载下投探空资料与加密探空资料对比分析",
+      "journal": "气象科技",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《气象科技》官网最新页面采集。",
+      "url": "http://www.qxkj.net.cn/qxkj/article/abstract/20260103"
     }
   ],
   "statuses": [
@@ -254,10 +294,10 @@
     },
     {
       "source": "气象",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 5,
       "url": "http://qxqk.nmc.cn/qx/ch/index.aspx",
-      "message": "timed out"
+      "message": "成功"
     },
     {
       "source": "气象学报",
@@ -289,10 +329,10 @@
     },
     {
       "source": "热带气象学报",
-      "ok": true,
-      "count": 5,
+      "ok": false,
+      "count": 0,
       "url": "https://rdqxxb.itmm.org.cn/",
-      "message": "成功"
+      "message": "未采集到论文"
     },
     {
       "source": "暴雨灾害",
@@ -303,10 +343,10 @@
     },
     {
       "source": "气象科技",
-      "ok": false,
-      "count": 0,
+      "ok": true,
+      "count": 5,
       "url": "http://www.qxkj.net.cn/",
-      "message": "<urlopen error [Errno -2] Name or service not known>"
+      "message": "成功"
     },
     {
       "source": "中国农业气象",
@@ -316,14 +356,5 @@
       "message": "未采集到论文"
     }
   ],
-  "errors": [
-    {
-      "source": "气象",
-      "error": "timed out"
-    },
-    {
-      "source": "气象科技",
-      "error": "<urlopen error [Errno -2] Name or service not known>"
-    }
-  ]
+  "errors": []
 }
