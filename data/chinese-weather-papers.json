@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:46:56Z",
+  "updatedAt": "2027-01-02T03:27:19Z",
   "source": "GitHub Actions: public Chinese meteorology journal pages",
   "count": 35,
   "papers": [
@@ -205,14 +205,6 @@
     },
     {
       "topic": "中文期刊",
-      "title": "智能体驱动的极端暴雨诊断分析预报技术",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026−289"
-    },
-    {
-      "topic": "中文期刊",
       "title": "基于F1分数优化的LightGBM双偏振雷达QPE短时强降水估测技术研究",
       "journal": "暴雨灾害",
       "year": "最新目录",
@@ -221,27 +213,35 @@
     },
     {
       "topic": "中文期刊",
+      "title": "湖北分级雷暴大风多源观测特征及随机森林识别",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-233"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "台风“海葵”降水非对称性特征的多模式预报检验及偏差分析",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-054"
+    },
+    {
+      "topic": "中文期刊",
+      "title": "智能体驱动的极端暴雨诊断分析预报技术",
+      "journal": "暴雨灾害",
+      "year": "最新目录",
+      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
+      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026−289"
+    },
+    {
+      "topic": "中文期刊",
       "title": "偏南风背景下秦巴山区致灾性大暴雨特征及成因分析",
       "journal": "暴雨灾害",
       "year": "最新目录",
       "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
       "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-115"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "基于SRCTN 算法的降水场精细化重建方法研究",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2025-268"
-    },
-    {
-      "topic": "中文期刊",
-      "title": "南京地区低能见度事件预报订正及偏差分析",
-      "journal": "暴雨灾害",
-      "year": "最新目录",
-      "note": "由 GitHub Actions 从《暴雨灾害》官网最新页面采集。",
-      "url": "http://byzh.org.cn/article/doi/10.12406/byzh.2026-148"
     },
     {
       "topic": "中文期刊",
